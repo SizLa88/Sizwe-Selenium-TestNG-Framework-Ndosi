@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #################################################
 # Maven
 #################################################
@@ -23,10 +24,29 @@ out/
 # Eclipse
 #################################################
 
+=======
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+.idea/
+### Eclipse ###
+>>>>>>> origin/main
 .apt_generated
 .classpath
 .factorypath
 .project
+<<<<<<< HEAD
 .settings/
 .springBeans
 .sts4-cache
@@ -36,16 +56,27 @@ out/
 # NetBeans
 #################################################
 
+=======
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+>>>>>>> origin/main
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
+<<<<<<< HEAD
 
+=======
+>>>>>>> origin/main
 build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
+<<<<<<< HEAD
 
 #################################################
 # VS Code
@@ -101,3 +132,10 @@ Screenshots/
 
 .DS_Store
 Thumbs.db
+=======
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+>>>>>>> origin/main

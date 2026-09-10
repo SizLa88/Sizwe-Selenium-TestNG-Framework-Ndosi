@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sizwe Selenium TestNG Framework Ndosi
 
 Personal automation testing sandbox containing Selenium WebDriver, Java, TestNG, Maven, Page Object Model (POM), Extent Reports and Data-Driven Testing exercises completed as part of the SeleniumJava5thGroup2026 automation bootcamp.
@@ -44,3 +45,16 @@ src
 Sizwe Ngwenya
 Junior Test Analyst
 `
+=======
+# Selenium Java Framework
+This is the framework for selenium java
+
+## Software used or reuired
+* Intellij-
+  * Comminity edition
+
+## Dependencies required
+* Maven
+* selenium
+* testng
+>>>>>>> origin/main
